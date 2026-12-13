@@ -1,0 +1,17 @@
+{
+  "name": "workforce-time-calculators",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Open formulas and reusable modules for RemoteTeamOps workforce time, monitoring ROI, compliance lookups, and timesheet CSV helpers.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test packages/*/index.test.ts packages/monitoring-roi-model/calculate.test.ts"
+  },
+  "exports": {
+    "./decimal-time-math": "./packages/decimal-time-math/index.ts",
+    "./monitoring-roi-model": "./packages/monitoring-roi-model/index.ts",
+    "./us-monitoring-compliance": "./packages/us-monitoring-compliance/index.ts",
+    "./timesheet-csv-generators": "./packages/timesheet-csv-generators/index.ts"
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "version": "2026",
+  "sourceCsv": "reference-tables/us-state-monitoring-laws.csv",
+  "disclaimer": "General information, not legal advice. Generated from the CSV in this repository; verify current statutes before relying on any entry.",
+  "states": [
+    {
+      "state": "Alabama",
+      "abbreviation": "AL",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Federal ECPA baseline)",
+      "statutoryCivilPenalty": "No",
+      "callAudioConsentRule": "One-party consent (Ala. Code § 13A-11-30)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Alaska",
+      "abbreviation": "AK",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Federal ECPA baseline)",
+      "statutoryCivilPenalty": "No",
+      "callAudioConsentRule": "One-party consent (Alaska Stat. § 42.20.310)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Arizona",
+      "abbreviation": "AZ",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Federal ECPA baseline)",
+      "statutoryCivilPenalty": "No",
+      "callAudioConsentRule": "One-party consent (Ariz. Rev. Stat. § 13-3005)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Arkansas",
+      "abbreviation": "AR",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Federal ECPA baseline)",
+      "statutoryCivilPenalty": "No",
+      "callAudioConsentRule": "One-party consent (Ark. Code § 5-60-120)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "California",
+      "abbreviation": "CA",
+      "priorElectronicMonitoringNoticeRequired": "Conditional (Privacy Notice)",
+      "primaryStatuteCitation": "CCPA/CPRA (Cal. Civ. Code § 1798.100); Cal. Penal Code § 632; Cal. Lab. Code § 435",
+      "statutoryCivilPenalty": "Civil penalties up to $2,500 per violation ($7,500 intentional)",
+      "callAudioConsentRule": "All-party consent (Cal. Penal Code § 632)",
+      "keyEmployerComplianceNote2026": "No standalone pre-monitoring notice statute in 2026, but CCPA requires Notice at Collection for employee data; audio/video banned in restrooms/locker rooms."
+    },
+    {
+      "state": "Colorado",
+      "abbreviation": "CO",
+      "priorElectronicMonitoringNoticeRequired": "Public Employers Only",
+      "primaryStatuteCitation": "Colo. Rev. Stat. § 24-72-204.5",
+      "statutoryCivilPenalty": "Varies by public agency policy",
+      "callAudioConsentRule": "One-party consent (Colo. Rev. Stat. § 18-9-303)",
+      "keyEmployerComplianceNote2026": "Public employers operating email systems must adopt a written email monitoring policy; private employers follow federal baseline."
+    },
+    {
+      "state": "Connecticut",
+      "abbreviation": "CT",
+      "priorElectronicMonitoringNoticeRequired": "Yes (Mandatory Prior Written + Posting)",
+      "primaryStatuteCitation": "Conn. Gen. Stat. § 31-48d (as amended by Public Act 26-73, eff. Oct 1, 2026)",
+      "statutoryCivilPenalty": "Up to $500 (1st), $1,000 (2nd), $3,000 (3rd+ offense)",
+      "callAudioConsentRule": "All-party consent for phone calls (Conn. Gen. Stat. § 52-570d)",
+      "keyEmployerComplianceNote2026": "Prior written notice of monitoring types AND specific premises locations, conspicuous posting, plus pre-hire written list of prohibited activities."
+    },
+    {
+      "state": "Delaware",
+      "abbreviation": "DE",
+      "priorElectronicMonitoringNoticeRequired": "Yes (Daily Electronic OR Signed One-Time)",
+      "primaryStatuteCitation": "19 Del. C. § 705",
+      "statutoryCivilPenalty": "$100 civil penalty per violation",
+      "callAudioConsentRule": "One-party consent under wiretap act (11 Del. C. § 2402)",
+      "keyEmployerComplianceNote2026": "Must provide either daily electronic notice upon login/access OR a one-time written/electronic notice acknowledged by the employee."
+    },
+    {
+      "state": "District of Columbia",
+      "abbreviation": "DC",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (D.C. Code § 23-542 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (D.C. Code § 23-542)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Florida",
+      "abbreviation": "FL",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Fla. Stat. § 934.03 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (Fla. Stat. § 934.03)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required, but all-party consent applies strictly to audio/call recording."
+    },
+    {
+      "state": "Georgia",
+      "abbreviation": "GA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (O.C.G.A. § 16-11-62 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (O.C.G.A. § 16-11-66)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Hawaii",
+      "abbreviation": "HI",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Haw. Rev. Stat. § 803-42 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Haw. Rev. Stat. § 803-42)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Idaho",
+      "abbreviation": "ID",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Idaho Code § 18-6702 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Idaho Code § 18-6702)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Illinois",
+      "abbreviation": "IL",
+      "priorElectronicMonitoringNoticeRequired": "Biometric / Audio Rules Only",
+      "primaryStatuteCitation": "740 ILCS 14 (BIPA); 720 ILCS 5/14 (Eavesdropping)",
+      "statutoryCivilPenalty": "BIPA: $1,000–$5,000 per violation",
+      "callAudioConsentRule": "All-party consent (720 ILCS 5/14)",
+      "keyEmployerComplianceNote2026": "No general computer monitoring notice law, but written consent required before collecting biometric identifiers (fingerprint/face login) and all-party consent for audio."
+    },
+    {
+      "state": "Indiana",
+      "abbreviation": "IN",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Ind. Code § 35-33.5-5-5 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Ind. Code § 35-31.5-2-176)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Iowa",
+      "abbreviation": "IA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Iowa Code § 808B.2 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Iowa Code § 808B.2)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Kansas",
+      "abbreviation": "KS",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Kan. Stat. § 21-6101 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Kan. Stat. § 21-6101)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Kentucky",
+      "abbreviation": "KY",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Ky. Rev. Stat. § 526.010 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Ky. Rev. Stat. § 526.010)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Louisiana",
+      "abbreviation": "LA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (La. R.S. § 15:1303 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (La. R.S. § 15:1303)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Maine",
+      "abbreviation": "ME",
+      "priorElectronicMonitoringNoticeRequired": "Yes (Interview Disclosure + Annual Written)",
+      "primaryStatuteCitation": "26 M.R.S. § 620-A (LD 61, eff. July 29, 2026)",
+      "statutoryCivilPenalty": "$100 to $500 per violation",
+      "callAudioConsentRule": "One-party consent (15 M.R.S. § 709)",
+      "keyEmployerComplianceNote2026": "Must notify applicants during interviews, give annual written notice to employees, and allow workers to decline monitoring apps on personal devices (BYOD)."
+    },
+    {
+      "state": "Maryland",
+      "abbreviation": "MD",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Md. Code, Cts. & Jud. Proc. § 10-402)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (Md. Code, Cts. & Jud. Proc. § 10-402)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required, but all-party consent strictly required for recording calls or conversations."
+    },
+    {
+      "state": "Massachusetts",
+      "abbreviation": "MA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Mass. Gen. Laws ch. 272, § 99)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (Mass. Gen. Laws ch. 272, § 99)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required; strict all-party consent applies to any audio/call recording."
+    },
+    {
+      "state": "Michigan",
+      "abbreviation": "MI",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Mich. Comp. Laws § 750.539c)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (subject to participant exception)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Minnesota",
+      "abbreviation": "MN",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Minn. Stat. § 626A.02 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Minn. Stat. § 626A.02)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Mississippi",
+      "abbreviation": "MS",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Miss. Code § 41-29-531 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Miss. Code § 41-29-531)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Missouri",
+      "abbreviation": "MO",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Mo. Rev. Stat. § 542.402 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Mo. Rev. Stat. § 542.402)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Montana",
+      "abbreviation": "MT",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Mont. Code § 45-8-213 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (Mont. Code § 45-8-213)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required, but all-party consent required for recording conversations."
+    },
+    {
+      "state": "Nebraska",
+      "abbreviation": "NE",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Neb. Rev. Stat. § 86-290 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Neb. Rev. Stat. § 86-290)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Nevada",
+      "abbreviation": "NV",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Nev. Rev. Stat. § 200.620 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent for phone calls (Nev. Rev. Stat. § 200.620)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required; all-party consent applies to telephone wire communications."
+    },
+    {
+      "state": "New Hampshire",
+      "abbreviation": "NH",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (N.H. Rev. Stat. § 570-A:2)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (N.H. Rev. Stat. § 570-A:2)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required; strict all-party consent applies to audio/call recording."
+    },
+    {
+      "state": "New Jersey",
+      "abbreviation": "NJ",
+      "priorElectronicMonitoringNoticeRequired": "Vehicle GPS Tracking Only",
+      "primaryStatuteCitation": "N.J.S.A. § 34:6B-22",
+      "statutoryCivilPenalty": "Up to $1,000 (1st), $2,500 (subsequent violations)",
+      "callAudioConsentRule": "One-party consent (N.J.S.A. § 2A:156A-4)",
+      "keyEmployerComplianceNote2026": "Written notice required before using electronic tracking devices on vehicles operated by employees; general computer monitoring follows federal baseline."
+    },
+    {
+      "state": "New Mexico",
+      "abbreviation": "NM",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (N.M. Stat. § 30-12-1 wiretap baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (N.M. Stat. § 30-12-1)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "New York",
+      "abbreviation": "NY",
+      "priorElectronicMonitoringNoticeRequired": "Yes (Prior Written/Electronic + Acknowledgment + Posting)",
+      "primaryStatuteCitation": "N.Y. Civ. Rights Law § 52-c",
+      "statutoryCivilPenalty": "Up to $500 (1st), $1,000 (2nd), $3,000 (3rd+ offense)",
+      "callAudioConsentRule": "One-party consent (N.Y. Penal Law § 250.00)",
+      "keyEmployerComplianceNote2026": "Employers with a place of business in NY must give written/electronic notice upon hiring, obtain employee acknowledgment, and post notice conspicuously."
+    },
+    {
+      "state": "North Carolina",
+      "abbreviation": "NC",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (N.C. Gen. Stat. § 15A-287)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (N.C. Gen. Stat. § 15A-287)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "North Dakota",
+      "abbreviation": "ND",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (N.D. Cent. Code § 12.1-15-02)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (N.D. Cent. Code § 12.1-15-02)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Ohio",
+      "abbreviation": "OH",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Ohio Rev. Code § 2933.52)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Ohio Rev. Code § 2933.52)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Oklahoma",
+      "abbreviation": "OK",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Okla. Stat. tit. 13, § 176.4)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Okla. Stat. tit. 13, § 176.4)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Oregon",
+      "abbreviation": "OR",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Or. Rev. Stat. § 165.540)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent for in-person conversations; one-party for calls",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required; specific consent rules apply to recording conversations."
+    },
+    {
+      "state": "Pennsylvania",
+      "abbreviation": "PA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (18 Pa. Cons. Stat. § 5703)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "All-party consent (18 Pa. Cons. Stat. § 5704)",
+      "keyEmployerComplianceNote2026": "No statutory computer monitoring notice required; strict all-party consent applies to audio/call recording."
+    },
+    {
+      "state": "Rhode Island",
+      "abbreviation": "RI",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (R.I. Gen. Laws § 11-35-21)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (R.I. Gen. Laws § 11-35-21)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "South Carolina",
+      "abbreviation": "SC",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (S.C. Code § 17-30-30)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (S.C. Code § 17-30-30)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "South Dakota",
+      "abbreviation": "SD",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (S.D. Codified Laws § 23A-35A-20)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (S.D. Codified Laws § 23A-35A-20)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Tennessee",
+      "abbreviation": "TN",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Tenn. Code § 39-13-601)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Tenn. Code § 39-13-601)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Texas",
+      "abbreviation": "TX",
+      "priorElectronicMonitoringNoticeRequired": "Biometric Rules Only",
+      "primaryStatuteCitation": "Tex. Bus. & Com. Code § 503.001 (CUBI)",
+      "statutoryCivilPenalty": "Up to $25,000 per violation (AG enforcement)",
+      "callAudioConsentRule": "One-party consent (Tex. Penal Code § 16.02)",
+      "keyEmployerComplianceNote2026": "No general computer monitoring notice law, but informed consent required before capturing biometric identifiers (e.g., facial/fingerprint timeclocks)."
+    },
+    {
+      "state": "Utah",
+      "abbreviation": "UT",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Utah Code § 77-23a-4)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Utah Code § 77-23a-4)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Vermont",
+      "abbreviation": "VT",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (13 V.S.A. § 2605 privacy baseline)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (no general wiretap statute)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Virginia",
+      "abbreviation": "VA",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Va. Code § 19.2-62)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Va. Code § 19.2-62)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Washington",
+      "abbreviation": "WA",
+      "priorElectronicMonitoringNoticeRequired": "Biometric / Audio Rules Only",
+      "primaryStatuteCitation": "Wash. Rev. Code § 19.375; Wash. Rev. Code § 9.73.030",
+      "statutoryCivilPenalty": "Attorney General enforcement under CPA",
+      "callAudioConsentRule": "All-party consent (Wash. Rev. Code § 9.73.030)",
+      "keyEmployerComplianceNote2026": "No general computer monitoring notice law, but notice/consent required for biometric identifiers and all-party consent for recording private communications."
+    },
+    {
+      "state": "West Virginia",
+      "abbreviation": "WV",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (W. Va. Code § 62-1D-3)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (W. Va. Code § 62-1D-3)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Wisconsin",
+      "abbreviation": "WI",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Wis. Stat. § 968.31)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Wis. Stat. § 968.31)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    },
+    {
+      "state": "Wyoming",
+      "abbreviation": "WY",
+      "priorElectronicMonitoringNoticeRequired": "No",
+      "primaryStatuteCitation": "None (Wyo. Stat. § 7-3-702)",
+      "statutoryCivilPenalty": "None under monitoring notice law",
+      "callAudioConsentRule": "One-party consent (Wyo. Stat. § 7-3-702)",
+      "keyEmployerComplianceNote2026": "No statutory workplace monitoring notice required; standard handbook policy recommended."
+    }
+  ]
+}
