@@ -2,49 +2,46 @@
 
 Open formulas, reference tables, and reusable TypeScript modules behind the RemoteTeamOps workforce tools.
 
-**Live demo (tool #1):** [Employee Monitoring ROI & Idle Loss Calculator](https://remoteteamops.com/tools/employee-monitoring-roi-calculator/)
+**Tools Hub (all live calculators):** [RemoteTeamOps Free Payroll & Time Card Calculators](https://remoteteamops.com/tools/)
 
-[RemoteTeamOps.com](https://remoteteamops.com) publishes browser-based calculators for timekeeping, monitoring ROI, and US monitoring notice lookups. This repository is the public record of the formulas and static tables those pages use. No affiliate links. No account required to read the math.
+**Live calculators:**
+- [Employee Monitoring ROI & Idle Loss Calculator](https://remoteteamops.com/tools/employee-monitoring-roi-calculator/)
+- [Hours to Decimal Calculator](https://remoteteamops.com/tools/hours-to-decimal-calculator/)
+- [Time Card Calculator (with Lunch Breaks)](https://remoteteamops.com/tools/time-card-calculator/)
 
-Checked against the live ROI implementation and the CSV tables in this repo on **2026-12-13** (Asia/Shanghai).
+[RemoteTeamOps.com](https://remoteteamops.com) publishes browser-based calculators for payroll timekeeping, time card math, and employee monitoring ROI. This repository is the public record of the formulas and static reference tables those pages use. No affiliate links. No account required to read the math.
+
+Checked against the live calculator implementations and CSV tables on **2026-12-16** (Asia/Shanghai).
 
 ## What is in this repo
 
 | Path | Role |
 | --- | --- |
-| [packages/monitoring-roi-model](packages/monitoring-roi-model) | Tool #1 ROI / idle-loss math (matches the live page) |
-| [packages/decimal-time-math](packages/decimal-time-math) | Tools #2, #3, #4, #11, #12, #14 decimal time helpers |
-| [packages/us-monitoring-compliance](packages/us-monitoring-compliance) | Tools #5, #6, #7, #16 state lookup + draft text helpers |
-| [packages/timesheet-csv-generators](packages/timesheet-csv-generators) | Tools #8, #9, #10, #13, #15 CSV builders |
+| [packages/monitoring-roi-model](packages/monitoring-roi-model) | Base ROI / idle-loss math (matches the live page) |
+| [packages/decimal-time-math](packages/decimal-time-math) | Tools T-01, T-02, T-03, T-06 decimal time, lunch break & duration helpers |
+| [packages/timesheet-csv-generators](packages/timesheet-csv-generators) | Tools T-04, T-05, T-07, T-08 rate, PTO/FMLA, gross pay & salary helpers |
 | [reference-tables/minutes-to-decimal-chart.csv](reference-tables/minutes-to-decimal-chart.csv) | 1–60 minute decimal chart |
 | [reference-tables/us-state-monitoring-laws.csv](reference-tables/us-state-monitoring-laws.csv) | 50 states + DC monitoring notice quick reference |
 
-## Online tools (16)
+## Online tools (9)
 
-Only paths that currently return HTTP 200 are marked **Live**. Planned paths are listed for the roadmap; they are not online demos yet.
+Only paths that currently return HTTP 200 are marked **Live** with full links. Planned paths (T-03 through T-08) are listed for the current production roadmap; they are not online demos yet.
 
-| # | Tool | Package | Status | URL |
+| ID | Tool | Module | Status | URL |
 | --- | --- | --- | --- | --- |
-| 1 | Employee Monitoring ROI & Idle Loss Calculator | monitoring-roi-model | **Live** | https://remoteteamops.com/tools/employee-monitoring-roi-calculator/ |
-| 2 | Hours to Decimal Calculator & Timesheet Converter | decimal-time-math | Planned | `/tools/hours-to-decimal-calculator/` |
-| 3 | Time Elapsed & Work Duration Calculator | decimal-time-math | Planned | `/tools/time-duration-calculator/` |
-| 4 | Decimal to Hours & Minutes Converter | decimal-time-math | Planned | `/tools/decimal-to-hours-calculator/` |
-| 5 | US Employee Monitoring Law & Notice Checker | us-monitoring-compliance | Planned | `/tools/employee-monitoring-law-checker/` |
-| 6 | Employee Electronic Monitoring Notice Generator | us-monitoring-compliance | Planned | `/tools/electronic-monitoring-notice-generator/` |
-| 7 | Employee Monitoring Consent Form Builder | us-monitoring-compliance | Planned | `/tools/employee-monitoring-consent-form-generator/` |
-| 8 | Custom Weekly & Bi-Weekly Timesheet Builder | timesheet-csv-generators | Planned | `/tools/weekly-timesheet-generator/` |
-| 9 | Free Payroll & Hourly Wage Calculator + Sheet | timesheet-csv-generators | Planned | `/tools/free-payroll-calculator/` |
-| 10 | PTO & Paid Time Off Accrual Tracker | timesheet-csv-generators | Planned | `/tools/pto-accrual-calculator/` |
-| 11 | Time Average & Shift Mean Calculator | decimal-time-math | Planned | `/tools/time-average-calculator/` |
-| 12 | Break Time & Meal Deduction Calculator | decimal-time-math | Planned | `/tools/break-time-calculator/` |
-| 13 | Employee Shift & Rotating Schedule Builder | timesheet-csv-generators | Planned | `/tools/shift-schedule-generator/` |
-| 14 | 6-Minute Increment Legal Billing Calculator | decimal-time-math | Planned | `/tools/legal-billing-increment-calculator/` |
-| 15 | Google Calendar to Timesheet CSV Converter | timesheet-csv-generators | Planned | `/tools/google-calendar-hours-calculator/` |
-| 16 | Remote & Hybrid Work Monitoring Policy Generator | us-monitoring-compliance | Planned | `/tools/remote-work-monitoring-policy-generator/` |
+| Base | Employee Monitoring ROI & Idle Loss Calculator | monitoring-roi-model | **Live** | https://remoteteamops.com/tools/employee-monitoring-roi-calculator/ |
+| T-01 | Hours to Decimal Calculator | decimal-time-math | **Live** | https://remoteteamops.com/tools/hours-to-decimal-calculator/ |
+| T-02 | Time Card Calculator (with Lunch Breaks) | decimal-time-math | **Live** | https://remoteteamops.com/tools/time-card-calculator/ |
+| T-03 | Biweekly Time Card Calculator (2 Weeks) | decimal-time-math | Planned | `/tools/biweekly-time-card-calculator/` |
+| T-04 | Billable Hours & 1099 Rate Calculator | timesheet-csv-generators | Planned | `/tools/billable-hours-calculator/` |
+| T-05 | PTO & Vacation Hours Calculator | timesheet-csv-generators | Planned | `/tools/pto-hours-calculator/` |
+| T-06 | Hours + Hours (Time Adder) Calculator | decimal-time-math | Planned | `/tools/hours-and-minutes-calculator/` |
+| T-07 | Hours & Gross Pay Calculator | timesheet-csv-generators | Planned | `/tools/hours-and-pay-calculator/` |
+| T-08 | Salary to Hourly Rate Converter | timesheet-csv-generators | Planned | `/tools/salary-to-hourly-calculator/` |
 
 ## Formulas
 
-### Tool #1 — Monitoring ROI / idle loss
+### Base Tool — Monitoring ROI / idle loss
 
 Matches the live calculator defaults: 15 people, $28/hr, 1.5 idle hours/day, 22 workdays/month, 30% recovery.
 
@@ -56,38 +53,50 @@ Matches the live calculator defaults: 15 people, $28/hr, 1.5 idle hours/day, 22 
 
 Default scenario: monthly loss **$13,860**, recovered **$4,158**, about **92.4×** at $3/seat and **27.7×** at $10/seat.
 
-### Tools #2 / #4 / #14 — Decimal hours
+### Tool T-01 — Decimal hours
 
-For minutes `m` in 0–60 (see the CSV for every row):
+For minutes `m` in 0–60 (see `reference-tables/minutes-to-decimal-chart.csv` for every row):
 
 - Exact 4 dp = round(m / 60, 4)
 - Payroll 2 dp = round(m / 60, 2)
 - Quarter-hour nearest = round(round(m / 15) × 0.25, 2)
-- Legal 6-minute round up = round(ceil(m / 6) × 0.1, 1)
 
 Decimal → clock time uses totalMinutes = round(decimal × 60), then hours and minutes.
 
-### Tool #3 — Duration
+### Tools T-02 / T-03 — Weekly & Biweekly Time Card (with lunch breaks)
 
-Net minutes = end − start − unpaid break. If end < start, add 24 hours (overnight). Report HH:MM and decimal hours.
+- Daily net minutes = end − start − unpaid lunch minutes (if end < start, add 24 hours for overnight shifts)
+- Weekly / biweekly totals reported in both `HH:MM` and decimal hours (`round(totalMinutes / 60, 2)`)
+- Biweekly mode (T-03) tracks 14 days and flags weekly hours exceeding the overtime threshold (default 40h/week)
 
-### Tool #11 — Average
+### Tool T-04 — Billable hours & 1099 hourly rate
 
-Average minutes across HH:MM, HH:MM:SS, or raw minute samples; also total, min, max, and count.
+- Gross billable revenue = billableHours × hourlyRate
+- Target hourly rate = (targetNetIncome + annualOverhead) ÷ (billableWeeks × billableHoursPerWeek), adjusted for estimated self-employment tax
 
-### Tool #12 — Break deduction
+**General information, not tax or accounting advice.**
 
-Payable minutes = shift minutes − unpaid meal minutes. Paid rest breaks stay inside payable time.
+### Tool T-05 — PTO accrual & FMLA 1,250-hour check
 
-### Tools #8–#10 / #13 / #15 — CSV helpers
+- PTO days equivalent = accruedPtoHours ÷ standardWorkdayHours (default 8h)
+- FMLA eligibility check compares trailing 12-month worked hours against the 1,250-hour threshold
 
-String builders only. Weekly timesheet splits regular vs overtime at a configurable threshold (default 40h). Payroll estimates gross and a simple withholding %. PTO accrual supports annual grant, per-hour, or per-pay-period modes. Shift schedules flag weekly hours over the OT threshold. Calendar rows sum ISO start/end durations.
+**General information, not legal advice.** Confirm current statutes and employer policies before relying on any entry.
 
-### Tools #5–#7 / #16 — Compliance helpers
+### Tool T-06 — Hours + hours (time adder)
 
-JSON under `packages/us-monitoring-compliance/data/` is generated from `reference-tables/us-state-monitoring-laws.csv` (50 states + DC). Draft notice / consent / policy helpers only fill plain-text templates from that table.
+Sums or subtracts multiple `HH:MM` entries into total minutes, formatted as `HH:MM` and decimal hours.
 
-**General information, not legal advice.** Confirm current statutes before relying on any entry.
+### Tool T-07 — Hours & gross pay
+
+- Regular pay = min(weeklyHours, otThreshold) × hourlyRate
+- Overtime pay = max(0, weeklyHours − otThreshold) × hourlyRate × 1.5
+- Gross pay = regularPay + overtimePay (pre-tax only; federal, state, and local tax withholdings are excluded)
+
+### Tool T-08 — Salary to hourly rate
+
+- Hourly rate = annualSalary ÷ (weeksPerYear × hoursPerWeek) (default 52 weeks × 40 hours = 2,080 hours/year)
+- Supports bidirectional conversion across annual, monthly, biweekly, weekly, and hourly rates
 
 ## Run the tests
 
@@ -95,10 +104,3 @@ Node 22+:
 
 ```bash
 npm test
-```
-
-## License
-
-MIT © 2026 moeinsight. See [LICENSE](LICENSE).
-
-Sources and update notes: [SOURCES.md](SOURCES.md).
