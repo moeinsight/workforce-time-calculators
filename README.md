@@ -8,10 +8,11 @@ Open formulas, reference tables, and reusable TypeScript modules behind the Remo
 - [Employee Monitoring ROI & Idle Loss Calculator](https://remoteteamops.com/tools/employee-monitoring-roi-calculator/)
 - [Hours to Decimal Calculator](https://remoteteamops.com/tools/hours-to-decimal-calculator/)
 - [Time Card Calculator (with Lunch Breaks)](https://remoteteamops.com/tools/time-card-calculator/)
+- [Biweekly Time Card Calculator (2 Weeks)](https://remoteteamops.com/tools/biweekly-time-card-calculator/)
 
 [RemoteTeamOps.com](https://remoteteamops.com) publishes browser-based calculators for payroll timekeeping, time card math, and employee monitoring ROI. This repository is the public record of the formulas and static reference tables those pages use. No affiliate links. No account required to read the math.
 
-Checked against the live calculator implementations and CSV tables on **2026-12-16** (Asia/Shanghai).
+Checked against the live calculator implementations and CSV tables on **2026-12-19** (Asia/Shanghai).
 
 ## What is in this repo
 
@@ -25,14 +26,14 @@ Checked against the live calculator implementations and CSV tables on **2026-12-
 
 ## Online tools (9)
 
-Only paths that currently return HTTP 200 are marked **Live** with full links. Planned paths (T-03 through T-08) are listed for the current production roadmap; they are not online demos yet.
+Only paths that currently return HTTP 200 are marked **Live** with full links. Planned paths (T-04 through T-08) are listed for the current production roadmap; they are not online demos yet.
 
 | ID | Tool | Module | Status | URL |
 | --- | --- | --- | --- | --- |
 | Base | Employee Monitoring ROI & Idle Loss Calculator | monitoring-roi-model | **Live** | https://remoteteamops.com/tools/employee-monitoring-roi-calculator/ |
 | T-01 | Hours to Decimal Calculator | decimal-time-math | **Live** | https://remoteteamops.com/tools/hours-to-decimal-calculator/ |
 | T-02 | Time Card Calculator (with Lunch Breaks) | decimal-time-math | **Live** | https://remoteteamops.com/tools/time-card-calculator/ |
-| T-03 | Biweekly Time Card Calculator (2 Weeks) | decimal-time-math | Planned | `/tools/biweekly-time-card-calculator/` |
+| T-03 | Biweekly Time Card Calculator (2 Weeks) | decimal-time-math | **Live** | https://remoteteamops.com/tools/biweekly-time-card-calculator/ |
 | T-04 | Billable Hours & 1099 Rate Calculator | timesheet-csv-generators | Planned | `/tools/billable-hours-calculator/` |
 | T-05 | PTO & Vacation Hours Calculator | timesheet-csv-generators | Planned | `/tools/pto-hours-calculator/` |
 | T-06 | Hours + Hours (Time Adder) Calculator | decimal-time-math | Planned | `/tools/hours-and-minutes-calculator/` |
